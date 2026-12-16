@@ -34,6 +34,7 @@ h1, h2, h3 {
 h1 { font-size: clamp(2.5rem, 7vw, 6rem); }
 h2 { font-size: clamp(2rem, 4.5vw, 3.5rem); }
 h3 { font-size: clamp(1.25rem, 2vw, 1.6rem); }
+h1.hero-title { font-size: clamp(3rem, 8.4vw, 7.2rem); }
 
 p { font-size: clamp(1rem, 1.3vw, 1.2rem); max-width: 60ch; }
 
